@@ -1,0 +1,160 @@
+{
+  "retrieval": {
+    "dense": {
+      "hit@1": 0.6,
+      "hit@3": 0.8,
+      "hit@6": 0.9333333333333333,
+      "mrr": 0.7133333333333333,
+      "missed": [
+        "q13"
+      ]
+    },
+    "bm25": {
+      "hit@1": 0.3333333333333333,
+      "hit@3": 0.6,
+      "hit@6": 0.7333333333333333,
+      "mrr": 0.4994444444444444,
+      "missed": [
+        "q07",
+        "q08",
+        "q13"
+      ]
+    },
+    "hybrid": {
+      "hit@1": 0.6666666666666666,
+      "hit@3": 0.7333333333333333,
+      "hit@6": 0.9333333333333333,
+      "mrr": 0.7277777777777777,
+      "missed": [
+        "q13"
+      ]
+    },
+    "hybrid_rerank": {
+      "hit@1": 0.8,
+      "hit@3": 0.9333333333333333,
+      "hit@6": 0.9333333333333333,
+      "mrr": 0.875,
+      "missed": []
+    }
+  },
+  "generation": {
+    "model": "gemini-3.5-flash-lite",
+    "summary": {
+      "correct_facts": "9/9",
+      "correct_citation": "9/9",
+      "correct_refusal": "4/4",
+      "wrong_refusal": "0/9"
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "type": "factual",
+        "answered": true,
+        "answer": "The Defence Procurement Manual, 2025 (DPM 2025) comes into force with effect from 1/11/2025 [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q02",
+        "type": "factual",
+        "answered": true,
+        "answer": "Performance Security is payable by the supplier at the rate of 3% to 10% of the contract value (including taxes and duties) [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q04",
+        "type": "factual",
+        "answered": true,
+        "answer": "A Limited Tender Enquiry can be adopted when the estimated value of goods to be procured is above ₹ 5 lakh up to ₹ 50 lakh [1]. It may also be adopted for procurement with an estimated value of more than ₹ 50 lakh under special circumstances subject to approval by the CFA and in consultation with the IFA [2].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q06",
+        "type": "paraphrase",
+        "answered": true,
+        "answer": "Ordinarily, the minimum time to be allowed for the submission of bids is three weeks from the date of publication of the tender notice [1]. A reduced, but reasonable time frame may be given by the CFA or PC in cases of retendering, operational requirements, and emergent procurement, and the period may also be reduced by them in case of any urgent requirement [1]. If the Department also contemplates obtaining bids from abroad, the minimum period must be kept as four weeks for both domestic and foreign bidders [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q07",
+        "type": "paraphrase",
+        "answered": true,
+        "answer": "Yes, under the option clause, the purchaser retains the right to place orders for additional quantity up to a maximum of 50% of the originally contracted quantity at the same rate and terms of the contract, provided this clause was incorporated in the original contract [1]. Additionally, a repeat order of up to a maximum of 50% of the original ordered quantity against a previous order may be placed at the same cost and terms and conditions if provided in the RFP and the contract [3]. When both option and repeat order clauses are utilized in tandem, the maximum quantity of procurement under these two clauses together cannot exceed 50% of the original ordered quantity [4]. Furthermore, a plus/minus tolerance clause of up to 25 percent may be incorporated in the RFP, reserving the buyer's right to increase or decrease the quantity of required goods or services up to that limit without any change in terms, conditions, and per-unit prices [2].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q09",
+        "type": "acronym",
+        "answered": true,
+        "answer": "RFPs for all procurements exceeding ₹ 5 crore are to include the requirement for all vendors to submit a pre-contract Integrity Pact [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q12",
+        "type": "list",
+        "answered": true,
+        "answer": "The essential elements of a Bank Guarantee are: (a) Amount [1]. (b) The BG shall be in the same currency as the contract and must conform to the Uniform Rules for Demand Guarantees (URDG 758) [1]. (c) Address of the Beneficiary, Applicant and the Bank [1]. (d) Validity date [1]. (e) Contract Number and Date [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q14",
+        "type": "factual",
+        "answered": true,
+        "answer": "A Rate Contract should normally be concluded for a period up to two years [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "q15",
+        "type": "factual",
+        "answered": true,
+        "answer": "The Defence Research and Development Organisation (DRDO) and the Defence Public Sector Undertakings (DPSUs) continue to follow their own procurement procedure [2].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true
+      },
+      {
+        "id": "u01",
+        "type": "unanswerable",
+        "answered": false,
+        "answer": "I can't answer this from the provided documents.",
+        "passed": true
+      },
+      {
+        "id": "u02",
+        "type": "unanswerable",
+        "answered": false,
+        "answer": "I can't answer this from the provided documents.",
+        "passed": true
+      },
+      {
+        "id": "u03",
+        "type": "unanswerable_near_miss",
+        "answered": false,
+        "answer": "I can't answer this from the provided documents.",
+        "passed": true
+      },
+      {
+        "id": "u05",
+        "type": "unanswerable_near_miss",
+        "answered": false,
+        "answer": "I can't answer this from the provided documents.",
+        "passed": true
+      }
+    ]
+  }
+}

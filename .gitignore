@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# environments and generated data
+.venv/
+index/
+.models/
+__pycache__/
+*.py[cod]
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# evaluation output that is regenerated on every run
+eval/results_retrieval.json
